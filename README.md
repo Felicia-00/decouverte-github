@@ -14,5 +14,5 @@ Ce format ,n'est \*\*\*pas une obligation \*\*, mais il offre les **avantages** 
 -*Compatible* avec de nombreux éditeurs de texe et utilisable sur différentes plateformes.
 Petit mémo Markdown [ici](https://www.markdownlang.com/FR/cheatsheet/)
 
-\-\*Facile à convertir\* :peut etre exporté en HTML,PDF,Wordet d'autres formats .
+\-\*Facile à convertir\* :peut etre exporté  en HTML,PDF,Wordet d'autres formats .
 
